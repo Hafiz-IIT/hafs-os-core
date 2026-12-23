@@ -72,6 +72,8 @@ The following changes were merged after the 2026-10-30 snapshot. CI is reported 
 | secure-doc-rag-agent | 1491d5c2843901bb7f25829493c29dc38d3a077d | Clarify lexical retrieval, caller-supplied authorization and storage limitations | [CI](https://github.com/Hafiz-IIT/secure-doc-rag-agent/actions/runs/51439820387) — success |
 | hafs-os-core | 54e13a5484f58dc48d34a85590608276f070ac50 | Align research map and mark old verification table historical | [CI](https://github.com/Hafiz-IIT/hafs-os-core/actions/runs/51439982501) — success |
 | safe-rl-action-gate | 1ba2aba7da94c6cfa675846a1bc7a727b4d5d8a8 | Rename as constrained action authorization; clarify no RL policy training | [CI](https://github.com/Hafiz-IIT/safe-rl-action-gate/actions/runs/51440131610) — success |
+| institutional-evidence-tracker | 006dc129a977858c77dc9668b10b4b5f0a838110 | Clarify that verifier IDs are caller-supplied and packet hashes are not signatures | [CI](https://github.com/Hafiz-IIT/institutional-evidence-tracker/actions/runs/51440344170) — success |
+| exim-document-truth-bench | 888b2b4781e559640fb7830e71236c4318123c99 | Position the synthetic document-truth benchmark as a companion to the EXIM flagship | [CI](https://github.com/Hafiz-IIT/exim-document-truth-bench/actions/runs/51440419443) — success |
 
 These are pull-request-head checks, not proof of scientific validity or external replication. A fresh current-main verification pass is still required before labeling every repository CI-VERIFIED at its latest HEAD.
 
