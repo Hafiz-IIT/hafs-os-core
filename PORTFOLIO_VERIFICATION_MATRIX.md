@@ -147,3 +147,5 @@ The research audit is available at [docs/EXIM_RESEARCH_LITERATURE_AUDIT_2026-12.
 
 | exim-document-truth-bench | 2117dd2584ecd061c19c40a7f2f16cfb4ad014f9 | Public document dataset/license register: DocILE, FUNSD, SROIE, CORD, DocVQA and model-baseline boundaries | CI success | DocILE requires research access approval; no dataset has been downloaded into this repo |
 | exim-document-truth-bench | 5ff6132e9dda561951234eec143ddd3e1dd76c51 | Real EXIM document annotation, ground-truth hierarchy, shipment-level splits and correlated-failure evaluation protocol | CI success | Protocol only; no permissioned shipment corpus or independent labels yet |
+
+| exim-document-truth-bench | 72dae3166621ac4282de64250e37f2c565c25a67 | FUNSD Tesseract OCR baseline harness with CER/WER, token precision/recall and conditional box-IoU; official terms-gated download; DocILE official-token downloader and OCR field-text coverage diagnostic | [PR #8 CI](https://github.com/Hafiz-IIT/exim-document-truth-bench/pull/8) — all checks success | No dataset files included and no real-dataset scores claimed; FUNSD terms must be accepted before download; DocILE requires approved research token |
