@@ -54,19 +54,26 @@ The table below is a historical verification snapshot generated on 2026-10-30. I
 
 ## Maintenance performed on 2026-12-24
 
-The following repository changes were merged after the historical snapshot. Their GitHub Actions checks passed on the corresponding pull-request head commits before squash merge; the resulting merge commit SHAs differ from those tested head SHAs.
+The following changes were merged after the 2026-10-30 snapshot. CI is reported against the exact pull-request head SHA that was tested before squash merge; the merge commit SHA is recorded separately. Documentation-only profile changes are marked as such.
 
-| Repository | Merged commit | Change | PR-head verification |
+| Repository | Squash-merge commit | Change | PR-head verification |
 |---|---|---|---|
-| agent-evidence-probes | 617da51b91239265e91cd90f8644369b0feae8d8 | Proposition-scoped conflict detection, evidence validation and future-time rejection | [CI + tests](https://github.com/Hafiz-IIT/agent-evidence-probes/actions/runs/51438775990) |
-| memory-governor | 08b4fc40a51b57b59224bad733be088408ae6fae | Unicode format-control normalization and explicit trust-boundary documentation | [CI](https://github.com/Hafiz-IIT/memory-governor/actions/runs/51439060832) |
+| agent-evidence-probes | 617da51b91239265e91cd90f8644369b0feae8d8 | Proposition-scoped conflict detection, evidence validation and future-time rejection | [tests](https://github.com/Hafiz-IIT/agent-evidence-probes/actions/runs/51438775990) — success |
+| memory-governor | 08b4fc40a51b57b59224bad733be088408ae6fae | Unicode format-control normalization and explicit trust-boundary documentation | [CI](https://github.com/Hafiz-IIT/memory-governor/actions/runs/51439060832) — success |
 | Hafiz-IIT | 5f42d42d88ab4c3370ba0ee8c99ad2168cd8a13a | Profile README and education wording refresh | Documentation-only |
-| residual-rl-linear-priors | d887363059ed13f3372f45a3de6edf8183c34f05 | Align code project title with fixed residual implementation | [CI](https://github.com/Hafiz-IIT/residual-rl-linear-priors/actions/runs/51439611546) |
-| bayesian-safe-rl-lab | ffa1f40727e69703065ac6d73edfda5b97737772 | Rename to Gaussian uncertainty action gate | [CI](https://github.com/Hafiz-IIT/bayesian-safe-rl-lab/actions/runs/51439620868) |
-| hybrid-lqr-rl-control | 2873fd7e85d004b424ce86277e5c769708da7a4e | Align title with proportional feedback plus fixed residual | [CI](https://github.com/Hafiz-IIT/hybrid-lqr-rl-control/actions/runs/51439627933) |
-| cargo-scan-consistency-lab | 5bd6f70d38f5e4e057ee66de96e3cfd5a555d3aa | Preserve within-group sensor disagreements and validate inputs | [CI + tests](https://github.com/Hafiz-IIT/cargo-scan-consistency-lab/actions/runs/51439731856) |
+| residual-rl-linear-priors-paper | 02e130f41307c590ec6c784f034c9477621c80d6 | Rename manuscript title and abstract to match fixed residual-control prototype | [integrity](https://github.com/Hafiz-IIT/residual-rl-linear-priors-paper/actions/runs/51439336185) — success |
+| bayesian-safe-rl-paper | b566b9881ca2136391acadf1312ee8ce6721a96b | Rename manuscript to Gaussian uncertainty-based action gating | [integrity](https://github.com/Hafiz-IIT/bayesian-safe-rl-paper/actions/runs/51439344275) — success |
+| hybrid-lqr-rl-paper | 50b3d31e782e255c2513aade05aaaf599f5bac65 | Rename manuscript to linear feedback with bounded residual control | [integrity](https://github.com/Hafiz-IIT/hybrid-lqr-rl-paper/actions/runs/51439349610) — success |
+| residual-rl-linear-priors | d887363059ed13f3372f45a3de6edf8183c34f05 | Align code project title with fixed residual implementation | [CI](https://github.com/Hafiz-IIT/residual-rl-linear-priors/actions/runs/51439611546) — success |
+| bayesian-safe-rl-lab | ffa1f40727e69703065ac6d73edfda5b97737772 | Rename to Gaussian uncertainty action gate | [CI](https://github.com/Hafiz-IIT/bayesian-safe-rl-lab/actions/runs/51439620868) — success |
+| hybrid-lqr-rl-control | 2873fd7e85d004b424ce86277e5c769708da7a4e | Align title with proportional feedback plus fixed residual | [CI](https://github.com/Hafiz-IIT/hybrid-lqr-rl-control/actions/runs/51439627933) — success |
+| cargo-scan-consistency-lab | 5bd6f70d38f5e4e057ee66de96e3cfd5a555d3aa | Preserve within-group sensor disagreements and validate inputs | [CI](https://github.com/Hafiz-IIT/cargo-scan-consistency-lab/actions/runs/51439731856) — success |
+| EXIM-AI-Evidence-Gated-Autonomy | 3791361c5757f80d3b3c5d33c7f88a5eb66e2d95 | Document v1/v2 action-authority boundary and legacy risk-downgrade behavior | [Manuscript Build](https://github.com/Hafiz-IIT/EXIM-AI-Evidence-Gated-Autonomy/actions/runs/51438932368) — success |
+| secure-doc-rag-agent | 1491d5c2843901bb7f25829493c29dc38d3a077d | Clarify lexical retrieval, caller-supplied authorization and storage limitations | [CI](https://github.com/Hafiz-IIT/secure-doc-rag-agent/actions/runs/51439820387) — success |
+| hafs-os-core | 54e13a5484f58dc48d34a85590608276f070ac50 | Align research map and mark old verification table historical | [CI](https://github.com/Hafiz-IIT/hafs-os-core/actions/runs/51439982501) — success |
+| safe-rl-action-gate | 1ba2aba7da94c6cfa675846a1bc7a727b4d5d8a8 | Rename as constrained action authorization; clarify no RL policy training | [CI](https://github.com/Hafiz-IIT/safe-rl-action-gate/actions/runs/51440131610) — success |
 
-Other open maintenance pull requests are intentionally not represented as merged work. Regenerate this matrix from current main heads and workflow runs before using it as a live verification dashboard.
+These are pull-request-head checks, not proof of scientific validity or external replication. A fresh current-main verification pass is still required before labeling every repository CI-VERIFIED at its latest HEAD.
 
 ## Important interpretation boundary
 
