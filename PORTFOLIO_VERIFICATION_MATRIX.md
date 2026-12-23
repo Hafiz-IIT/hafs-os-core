@@ -106,6 +106,16 @@ The following 18 previously untouched repositories received code, test, security
 
 These checks establish that the configured tests or integrity workflows passed on the recorded PR heads. They do not establish production readiness, scientific validity, or external replication. The project roadmaps deliberately preserve future ambition separately from current implementation.
 
+## Engineering strengthening pass — 2026-12-24
+
+| Repository | Squash-merge commit | Change | PR-head verification |
+|---|---|---|---|
+| agent-evidence-probes | cc547c3e4bdf4cbd543a1a05bebec3173bc9f867 | Prevent one source from inflating independent support through multiple group labels; validate independence threshold type | [unit tests](https://github.com/Hafiz-IIT/agent-evidence-probes/actions/runs/51450151356) and [dataset validation](https://github.com/Hafiz-IIT/agent-evidence-probes/actions/runs/51450150994) — success |
+| secure-doc-rag-agent | 4d5dca6a9abdddb0e2658e4af3c8e2a33bfb218e | Require signed, expiring retrieval-scope capabilities; reject forged, tampered, expired and untrusted scopes | [unit tests](https://github.com/Hafiz-IIT/secure-doc-rag-agent/actions/runs/51450160286) and [unit tests](https://github.com/Hafiz-IIT/secure-doc-rag-agent/actions/runs/51450160137) — success |
+| exim-copilot-core | 36de9ff857b3733c224bd2f3b2a792d15038c8ab | Invalidate prior verification when new document evidence or a discrepancy is recorded | [unit tests](https://github.com/Hafiz-IIT/exim-copilot-core/actions/runs/51450307244) and [unit tests](https://github.com/Hafiz-IIT/exim-copilot-core/actions/runs/51450297084) — success |
+
+The capability signature in secure-doc-rag-agent protects the integrity of authorization scope claims; it does not authenticate the principal. The trusted issuer must authenticate identity before issuing a capability. Source independence labels in agent-evidence-probes remain caller-supplied metadata, and the support score remains heuristic. EXIM Copilot remains an in-memory workflow prototype. These changes do not establish production readiness or external validation.
+
 ## Important interpretation boundary
 
 CI verification means the repository's configured checks passed at the recorded current HEAD. It does **not** mean the research claims are externally validated, production deployed, scientifically peer reviewed, or safe for consequential real-world use.
