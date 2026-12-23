@@ -79,7 +79,7 @@ Each research prototype aims to provide:
 
 The broader research backlog includes directions such as residual RL, Koopman-inspired control, Bayesian safe RL, hybrid LQR + learned residual control, AI-agent memory security, multilingual reliability, EXIM multimodal evidence and logistics intelligence.
 
-See **docs/RECOVERED_RESEARCH_MAP.md** for the recovered publication map, current evidence-aligned paper titles and implementation boundaries.
+See **docs/RECOVERED_RESEARCH_MAP.md** for the recovered publication map, current evidence-aligned paper titles and implementation boundaries. See **PORTFOLIO_AMBITION_REGISTER.md** for the durable objective, current implementation boundary and next milestone for all 34 repositories.
 
 ## Background
 
