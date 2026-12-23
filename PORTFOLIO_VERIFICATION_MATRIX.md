@@ -140,3 +140,6 @@ The following integrations are now merged. Their deterministic connector tests p
 | hafs-os-core | 5ac539b0b0b020b796c4fe60366496130c5ee87 | Added cited literature/research-design audit and arXiv readiness review | [PR #9 checks](https://github.com/Hafiz-IIT/hafs-os-core/pull/9) — success | Research review does not establish novelty, independent replication or publication acceptance |
 
 The research audit is available at [docs/EXIM_RESEARCH_LITERATURE_AUDIT_2026-12.md](docs/EXIM_RESEARCH_LITERATURE_AUDIT_2026-12.md). The source-specific connector contracts and limitations are documented in each integration repository. No profile README or education wording was changed.
+
+
+| secure-doc-rag-agent | cd84f27d616575beb7b8e0c01192552038c2ee63 | Local PDF text/OCR ingestion, page-level provenance, SHA-256 document identity, HMAC pseudonymization of selected identifiers, and tenant/sensitivity-aware RAG ingestion | [PR #7 checks](https://github.com/Hafiz-IIT/secure-doc-rag-agent/pull/7) — success | Pipeline tested on generated PDF fixtures only; no private operational PDFs have been ingested yet; OCR output is not ground truth and redaction is incomplete |
