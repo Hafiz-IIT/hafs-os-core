@@ -117,6 +117,8 @@ These checks establish that the configured tests or integrity workflows passed o
 
 The capability signature in secure-doc-rag-agent protects the integrity of authorization scope claims; it does not authenticate the principal. The trusted issuer must authenticate identity before issuing a capability. Source independence labels in agent-evidence-probes remain caller-supplied metadata, and the support score remains heuristic. EXIM Copilot remains an in-memory workflow prototype. These changes do not establish production readiness or external validation.
 
+| residual-rl-linear-priors | 46a93c6184131903d3a754b956c9ffe90e14ecf0 | Add tabular Q-learning residual policy, bounded action set, seeded training, matched held-out disturbance evaluator and tests; clarify evidence limits in README/status/protocol | [CI run 51452167362](https://github.com/Hafiz-IIT/residual-rl-linear-priors/actions/runs/51452167362) — success |
+
 ## Important interpretation boundary
 
 CI verification means the repository's configured checks passed at the recorded current HEAD. It does **not** mean the research claims are externally validated, production deployed, scientifically peer reviewed, or safe for consequential real-world use.
