@@ -143,3 +143,4 @@ The research audit is available at [docs/EXIM_RESEARCH_LITERATURE_AUDIT_2026-12.
 
 
 | secure-doc-rag-agent | cd84f27d616575beb7b8e0c01192552038c2ee63 | Local PDF text/OCR ingestion, page-level provenance, SHA-256 document identity, HMAC pseudonymization of selected identifiers, and tenant/sensitivity-aware RAG ingestion | [PR #7 checks](https://github.com/Hafiz-IIT/secure-doc-rag-agent/pull/7) — success | Pipeline tested on generated PDF fixtures only; no private operational PDFs have been ingested yet; OCR output is not ground truth and redaction is incomplete |
+| secure-doc-rag-agent | b7518bbbb5f7b3b198846f94a3818ec297469ae7 | Add end-to-end image-only PDF OCR test using the real Tesseract binary in CI | [PR #8 checks](https://github.com/Hafiz-IIT/secure-doc-rag-agent/pull/8) — success | Generated scanned fixture only; no real operational PDFs ingested; OCR output remains unverified ground truth |
