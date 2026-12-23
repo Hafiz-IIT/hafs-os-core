@@ -77,6 +77,35 @@ The following changes were merged after the 2026-10-30 snapshot. CI is reported 
 
 These are pull-request-head checks, not proof of scientific validity or external replication. A fresh current-main verification pass is still required before labeling every repository CI-VERIFIED at its latest HEAD.
 
+## Maintenance performed on 2026-12-24 — second batch
+
+The following 18 previously untouched repositories received code, test, security, or roadmap maintenance. The listed workflow links refer to the exact PR-head commits that passed before squash merge. For repositories with separate code and roadmap PRs, both merges are listed.
+
+| Repository | Squash-merge commit | Change | PR-head verification |
+|---|---|---|---|
+| logistics-optimization-lab | 8d52b690d27a67d143d3113500113269dfb34df8 | Validate Pareto route metrics and hop bounds | [CI/tests](https://github.com/Hafiz-IIT/logistics-optimization-lab/actions/runs/51446745115) — success |
+| cold-chain-digital-twin | ab0a6ad89864d89c174d79fdb9f431d379312e6a | Validate finite thermal inputs, cooling and positive time steps | [CI/tests](https://github.com/Hafiz-IIT/cold-chain-digital-twin/actions/runs/51446776582) — success |
+| port-operations-simulator | b556de9282c8ec718a7128994deaf722f47a0544 | Validate vessel timing and unique identifiers | [CI/tests](https://github.com/Hafiz-IIT/port-operations-simulator/actions/runs/51446803636) — success |
+| multi-agent-logistics-sim | 9c629330196d9fdc93b35d2754e16ed801e69e2e | Validate auction inputs, finite values and unique task/agent IDs | [CI/tests](https://github.com/Hafiz-IIT/multi-agent-logistics-sim/actions/runs/51446837553) — success |
+| traffic-incident-routing-lab | 6cebe823185f71a33dc64bb260547f952a4c55b0 | Validate incident intervals, road costs and query times | [CI/tests](https://github.com/Hafiz-IIT/traffic-incident-routing-lab/actions/runs/51446867275) — success |
+| predictive-intelligence-platform | e94627873b42ff3d95db83d87a3356adef13651d | Validate finite time-series values and backtest window definitions | [CI/tests](https://github.com/Hafiz-IIT/predictive-intelligence-platform/actions/runs/51446895961) — success |
+| hospital-ops-helpdesk | b08c37cce6f18373f8aa4251d92efe665f27bce8 | Normalize emergency-language detection and administrative categories | [CI/tests](https://github.com/Hafiz-IIT/hospital-ops-helpdesk/actions/runs/51447416853) — success |
+| privacy-aware-recommender-lab | 15a1f84134f5ccabe98d02f218142896fecf1438 | Validate consent events, recommendation inputs and unique item IDs | [CI/tests](https://github.com/Hafiz-IIT/privacy-aware-recommender-lab/actions/runs/51447227949) — success |
+| underwater-lifi-simulator | 664e63aa526495c484245ac7c438e5d5ffb7bc95 | Validate finite optical-link parameters and non-empty sweeps | [CI/tests](https://github.com/Hafiz-IIT/underwater-lifi-simulator/actions/runs/51447257685) — success |
+| multilingual-reliability-bench | 2f6653ab1e24e0214dc149bf6e5eb67d0e1fc89d | Require consistent language coverage across paired cases | [CI/tests](https://github.com/Hafiz-IIT/multilingual-reliability-bench/actions/runs/51447282234) — success |
+| koopman-control-lab | c001de736d2564ddb2d4fc734f83128287c286d9 | Enforce the preregistered ten-seed set before reporting df=9 intervals | [CI/tests](https://github.com/Hafiz-IIT/koopman-control-lab/actions/runs/51447312193) — success |
+| Smart-City-Management-Management | 7821fd46278e1ada995ea716da9eef3b431bc6a7 | Move environment setup instructions into docs and ignore local virtual environments | [CI](https://github.com/Hafiz-IIT/Smart-City-Management-Management/actions/runs/51447359035) — success |
+| college-ops-copilot-core | d23c76fe682e292213eb7727e7f692cb9b43b4de | Validate ticket inputs and whitespace-only required fields | [CI/tests](https://github.com/Hafiz-IIT/college-ops-copilot-core/actions/runs/51447683363) — success |
+| resturant-order-management | 424bfebac90103d5c14e06c37e9598a5a6690892 | Add JWT-protected management routes, bcrypt passwords, bootstrap token, backend package manifest and Node CI | [Node CI](https://github.com/Hafiz-IIT/resturant-order-management/actions/runs/51448106814) — success |
+| exim-copilot-core | e0517c13717e6d1837a9868b64c1c801f8785cf1 | Block reviewer verification while required documents or discrepancies remain | [CI/tests](https://github.com/Hafiz-IIT/exim-copilot-core/actions/runs/51448529821) — success |
+| exim-copilot-core | 3901dfdcb87f5a7f30759bd20f0ae4aa6a2ea7d3 | Preserve end-to-end EXIM co-pilot ambition in roadmap | [CI](https://github.com/Hafiz-IIT/exim-copilot-core/actions/runs/51448456230) — success |
+| agency-qa-orchestrator | 97a89327ee4e431e62a0b642a39ff9c6efb014a5 | Prevent empty requirements from passing the delivery-ready gate | [CI/tests](https://github.com/Hafiz-IIT/agency-qa-orchestrator/actions/runs/51448367014) — success |
+| agency-qa-orchestrator | 69c8937fa698ef2c7c8ec0c6ec4f6cf31944f3de | Preserve full evidence-gated delivery-orchestrator ambition in roadmap | [CI](https://github.com/Hafiz-IIT/agency-qa-orchestrator/actions/runs/51448486177) — success |
+| exim-multimodal-cargo-framework-paper | c7512d77e381943df333fe5d57eac343e83ecfc4 | Preserve the multimodal document, cargo, sensor and human-review target architecture | [Manuscript integrity](https://github.com/Hafiz-IIT/exim-multimodal-cargo-framework-paper/actions/runs/51448469952) — success |
+| koopman-control-paper | a5bf5b2ba735dafcb747d010f58edcbe2d51fc46 | Preserve the broader data-driven Koopman modeling and control research trajectory | [Manuscript integrity](https://github.com/Hafiz-IIT/koopman-control-paper/actions/runs/51448504123) — success |
+
+These checks establish that the configured tests or integrity workflows passed on the recorded PR heads. They do not establish production readiness, scientific validity, or external replication. The project roadmaps deliberately preserve future ambition separately from current implementation.
+
 ## Important interpretation boundary
 
 CI verification means the repository's configured checks passed at the recorded current HEAD. It does **not** mean the research claims are externally validated, production deployed, scientifically peer reviewed, or safe for consequential real-world use.
