@@ -59,3 +59,16 @@ A title moves toward an arXiv/Zenodo preprint only after:
 6. the manuscript clearly distinguishes proposals from measured evidence.
 
 This prevents a project idea from being misrepresented as completed research.
+
+## Current portfolio titles and implementation-aligned descriptions
+
+The historical titles above are preserved as recovered research ideas. The current public portfolio uses the following narrower titles so the name of a manuscript does not imply methods that the companion code does not yet implement.
+
+| Recovered research direction | Current evidence-aligned title | Current implementation boundary |
+|---|---|---|
+| Residual reinforcement learning with linear priors | **Bounded Nonlinear Residual Control Around a Linear Baseline** | Fixed deterministic residual in a scalar simulator; no trained RL policy yet. |
+| Koopman-based linear embeddings for control | **Koopman-Lifted Prediction of Scalar Nonlinear Dynamics** | Polynomial EDMD-style prediction on synthetic scalar maps; no physical controller or MPC validation. |
+| Bayesian safe reinforcement learning | **Gaussian Uncertainty-Based Action Gating for Scalar Control** | Scalar Normal-Normal posterior and interval heuristic; no sequential RL or formal safety certificate. |
+| Hybrid LQR and deep RL control | **Linear Feedback with Bounded Nonlinear Residual Control** | Proportional-feedback baseline plus fixed cubic residual; no Riccati solution or trained deep-RL policy. |
+
+A broader research direction may remain aspirational. Public titles, abstracts and claims should describe the current artifact first, then label proposed extensions as future work.

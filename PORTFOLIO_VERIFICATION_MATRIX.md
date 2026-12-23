@@ -1,6 +1,6 @@
-# Portfolio Verification Matrix
+# Portfolio Verification Matrix — Historical Snapshot
 
-Generated from GitHub Actions evidence on 2026-10-30.
+The table below is a historical verification snapshot generated on 2026-10-30. It is **not a current-head verification report** and must not be used to infer that the listed SHA values still match main.
 
 ## Status vocabulary
 
@@ -51,6 +51,22 @@ Generated from GitHub Actions evidence on 2026-10-30.
 
 - **hafs-os-core** — portfolio architecture/index; documentation and orchestration layer, not a single executable research experiment.
 - **Hafiz-IIT** — GitHub profile README repository; presentation layer.
+
+## Maintenance performed on 2026-12-24
+
+The following repository changes were merged after the historical snapshot. Their GitHub Actions checks passed on the corresponding pull-request head commits before squash merge; the resulting merge commit SHAs differ from those tested head SHAs.
+
+| Repository | Merged commit | Change | PR-head verification |
+|---|---|---|---|
+| agent-evidence-probes | 617da51b91239265e91cd90f8644369b0feae8d8 | Proposition-scoped conflict detection, evidence validation and future-time rejection | [CI + tests](https://github.com/Hafiz-IIT/agent-evidence-probes/actions/runs/51438775990) |
+| memory-governor | 08b4fc40a51b57b59224bad733be088408ae6fae | Unicode format-control normalization and explicit trust-boundary documentation | [CI](https://github.com/Hafiz-IIT/memory-governor/actions/runs/51439060832) |
+| Hafiz-IIT | 5f42d42d88ab4c3370ba0ee8c99ad2168cd8a13a | Profile README and education wording refresh | Documentation-only |
+| residual-rl-linear-priors | d887363059ed13f3372f45a3de6edf8183c34f05 | Align code project title with fixed residual implementation | [CI](https://github.com/Hafiz-IIT/residual-rl-linear-priors/actions/runs/51439611546) |
+| bayesian-safe-rl-lab | ffa1f40727e69703065ac6d73edfda5b97737772 | Rename to Gaussian uncertainty action gate | [CI](https://github.com/Hafiz-IIT/bayesian-safe-rl-lab/actions/runs/51439620868) |
+| hybrid-lqr-rl-control | 2873fd7e85d004b424ce86277e5c769708da7a4e | Align title with proportional feedback plus fixed residual | [CI](https://github.com/Hafiz-IIT/hybrid-lqr-rl-control/actions/runs/51439627933) |
+| cargo-scan-consistency-lab | 5bd6f70d38f5e4e057ee66de96e3cfd5a555d3aa | Preserve within-group sensor disagreements and validate inputs | [CI + tests](https://github.com/Hafiz-IIT/cargo-scan-consistency-lab/actions/runs/51439731856) |
+
+Other open maintenance pull requests are intentionally not represented as merged work. Regenerate this matrix from current main heads and workflow runs before using it as a live verification dashboard.
 
 ## Important interpretation boundary
 
