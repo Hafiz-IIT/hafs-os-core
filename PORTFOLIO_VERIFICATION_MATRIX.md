@@ -126,3 +126,17 @@ CI verification means the repository's configured checks passed at the recorded 
 The portfolio therefore keeps the evidence ladder explicit:
 
 **concept → architecture → implementation → tested → reproducible → experimentally validated → externally validated → deployed**
+
+
+## Real-data and API integration batch — 2026-12-24
+
+The following integrations are now merged. Their deterministic connector tests passed on the exact PR-head commits. **These checks validate client behaviour against controlled fixtures; they do not mean the scheduled live API smoke workflows have already executed successfully.** Live endpoint status remains pending until those workflows produce artifacts.
+
+| Repository | Squash-merge commit | Real source / integration | PR-head verification | Boundary |
+|---|---|---|---|---|
+| exim-document-truth-bench | 7eb76d20808b67f1c763d1cff3be1e902b495858 | UN Comtrade public preview API + World Bank Indicators API (customs LPI); bounded retry/backoff, schema validation, hash-addressed snapshots | [PR #7 checks](https://github.com/Hafiz-IIT/exim-document-truth-bench/pull/7) — success | Aggregate context only; not individual shipment-document truth |
+| traffic-incident-routing-lab | ec11e0a60ef3e4d68f72704ae491e685d3a05911 | OpenStreetMap OSRM Route API; coordinate/response validation, timeout/retry, GeoJSON route result | [PR #6 checks](https://github.com/Hafiz-IIT/traffic-incident-routing-lab/pull/6) — success | Road-network baseline, not live traffic, port queues or production dispatch |
+| cold-chain-digital-twin | 21e2e709882059742feee1072024d8a9d7461ec0 | Open-Meteo Historical Weather API; hourly ambient temperature ingestion, source URL/timestamp/hash, weather-driven simulation | [PR #5 checks](https://github.com/Hafiz-IIT/cold-chain-digital-twin/pull/5) — success | Reanalysis ambient temperature, not measured cargo/container telemetry; thermal model remains uncalibrated |
+| hafs-os-core | 5ac539b0b0b020b796c4fe60366496130c5ee87 | Added cited literature/research-design audit and arXiv readiness review | [PR #9 checks](https://github.com/Hafiz-IIT/hafs-os-core/pull/9) — success | Research review does not establish novelty, independent replication or publication acceptance |
+
+The research audit is available at [docs/EXIM_RESEARCH_LITERATURE_AUDIT_2026-12.md](docs/EXIM_RESEARCH_LITERATURE_AUDIT_2026-12.md). The source-specific connector contracts and limitations are documented in each integration repository. No profile README or education wording was changed.
