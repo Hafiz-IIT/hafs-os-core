@@ -83,7 +83,7 @@ See **docs/RECOVERED_RESEARCH_MAP.md** for the recovered publication map, curren
 
 ## Background
 
-I am an IIT Madras BS in Data Science & Applications student building across AI/ML, software systems, agent governance and operational intelligence, with long-running exposure to export-import and logistics workflows.
+I am an IIT Madras AI & Data Science student building across AI/ML, software systems, agent governance and operational intelligence, with long-running exposure to export-import and logistics workflows.
 
 The commercial EXIM work and the AI-safety research are intentionally connected by a common engineering problem:
 
